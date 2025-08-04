@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Janitri Dashboard Login Test Suite" parallel="methods" thread-count="1">
+    <test name="Login Page Tests">
+        <classes>
+            <class name="com.janitri.automation.tests.LoginPageTest">
+                <methods>
+                    <include name="testPageElementsPresence"/>
+                    <include name="testLoginButtonDisabledWhenFieldAreEmpty"/>
+                    <include name="testPasswordMaskedbutton"/>
+                    <include name="testInvalidLoginShowErrorMsg"/>
+                    <include name="testRandomCredentialsLogin"/>
+                    <include name="testLoginButtonStateWithValidFormat"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite> 

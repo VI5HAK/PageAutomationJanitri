@@ -1,0 +1,9 @@
+com\janitri\automation\utils\TestUtils.class
+com\janitri\automation\BaseTest.class
+com\janitri\automation\config\BrowserConfig.class
+com\janitri\automation\config\TestConfig.class
+com\janitri\automation\tests\BrowserExampleTest.class
+com\janitri\automation\config\BrowserConfig$1.class
+com\janitri\automation\config\BrowserConfig$BrowserType.class
+com\janitri\automation\pages\LoginPage.class
+com\janitri\automation\tests\LoginPageTest.class

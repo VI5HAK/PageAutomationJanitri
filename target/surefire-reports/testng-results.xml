@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-03T19:36:43 IST" name="Janitri Dashboard Login Test Suite" finished-at="2025-08-03T19:38:37 IST" duration-ms="114443">
+    <groups>
+    </groups>
+    <test started-at="2025-08-03T19:36:43 IST" name="Login Page Tests" finished-at="2025-08-03T19:38:37 IST" duration-ms="114443">
+      <class name="com.janitri.automation.tests.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:36:43 IST" name="setUp" finished-at="2025-08-03T19:36:51 IST" duration-ms="8040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPageElementsPresence()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:36:51 IST" name="testPageElementsPresence" description="Test page elements presence and basic functionality" finished-at="2025-08-03T19:37:02 IST" duration-ms="10497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPageElementsPresence -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:02 IST" name="tearDown" finished-at="2025-08-03T19:37:02 IST" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:02 IST" name="setUp" finished-at="2025-08-03T19:37:05 IST" duration-ms="3326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginButtonDisabledWhenFieldAreEmpty()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:05 IST" name="testLoginButtonDisabledWhenFieldAreEmpty" description="Test login button behavior with empty fields" finished-at="2025-08-03T19:37:08 IST" duration-ms="2648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginButtonDisabledWhenFieldAreEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:08 IST" name="tearDown" finished-at="2025-08-03T19:37:09 IST" duration-ms="408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:09 IST" name="setUp" finished-at="2025-08-03T19:37:12 IST" duration-ms="3180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPasswordMaskedbutton()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:12 IST" name="testPasswordMaskedbutton" description="Test password masking functionality" finished-at="2025-08-03T19:37:13 IST" duration-ms="1306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordMaskedbutton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:13 IST" name="tearDown" finished-at="2025-08-03T19:37:13 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:13 IST" name="setUp" finished-at="2025-08-03T19:37:17 IST" duration-ms="3396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLoginShowErrorMsg()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:17 IST" name="testInvalidLoginShowErrorMsg" description="Test invalid login shows error message" finished-at="2025-08-03T19:37:51 IST" duration-ms="34287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLoginShowErrorMsg -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:51 IST" name="tearDown" finished-at="2025-08-03T19:37:52 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:52 IST" name="setUp" finished-at="2025-08-03T19:37:55 IST" duration-ms="3562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRandomCredentialsLogin()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:37:55 IST" name="testRandomCredentialsLogin" description="Test random credentials login attempt" finished-at="2025-08-03T19:38:29 IST" duration-ms="34291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRandomCredentialsLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:38:29 IST" name="tearDown" finished-at="2025-08-03T19:38:30 IST" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:38:30 IST" name="setUp" finished-at="2025-08-03T19:38:34 IST" duration-ms="4383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginButtonStateWithValidFormat()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:38:34 IST" name="testLoginButtonStateWithValidFormat" description="Test login button state with valid format credentials" finished-at="2025-08-03T19:38:37 IST" duration-ms="2676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginButtonStateWithValidFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.janitri.automation.tests.LoginPageTest@7770f470]" started-at="2025-08-03T19:38:37 IST" name="tearDown" finished-at="2025-08-03T19:38:37 IST" duration-ms="378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.janitri.automation.tests.LoginPageTest -->
+    </test> <!-- Login Page Tests -->
+  </suite> <!-- Janitri Dashboard Login Test Suite -->
+</testng-results>
